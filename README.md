@@ -3,11 +3,6 @@
 > **Course:** Introduction to Econometrics · Institut Teknologi Sepuluh Nopember (ITS)  
 > **Year:** 2025
 
-[
-[
-[
-[
-
 ***
 
 ## Research Question
